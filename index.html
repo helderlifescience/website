@@ -455,29 +455,20 @@ textarea{min-height:130px;resize:vertical}
 <div class="eyebrow">Career Application</div>
 <h2>Take the Next Step in Your Career.</h2>
 <br>
-<p>Submit your details and our team can review your application for relevant opportunities.</p>
+<p>Apply online through our application form and our team will review your profile for relevant opportunities.</p>
 
 </div>
-<form id="careerForm">
-<input type="hidden" name="_subject" value="New Career Application - Helder Life Science">
-<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-<h3 style="margin-bottom:20px">Apply Now</h3>
-<div class="form-row">
-<div class="form-group"><label>Full Name *</label><input required name="name"></div>
-<div class="form-group"><label>Mobile Number *</label><input required type="tel" name="phone"></div>
+<div class="career-apply-card" style="background:#fff;border:1px solid var(--border);border-radius:10px;padding:34px 30px;box-shadow:0 10px 30px rgba(18,58,89,.08)">
+<h3 style="margin-bottom:12px">Apply Now</h3>
+<p style="color:var(--muted);margin-bottom:18px">Fill our short online application form. It takes about 2 minutes, and our HR team will contact shortlisted candidates.</p>
+<ul style="margin:0 0 22px 18px;color:var(--ink);line-height:1.9">
+<li>Position: Medical Representative (MR)</li>
+<li>Locations: Hisar • Hansi • Barwala • Tohana • Fatehabad • Bhiwani</li>
+<li>Freshers and experienced candidates welcome</li>
+</ul>
+<a class="btn" href="https://forms.gle/JhHBmye2ePnKoccH9" target="_blank" rel="noopener">Open Application Form</a>
+<p style="font-size:.85rem;color:#60717c;margin-top:16px">For any questions, email <a href="mailto:info@helderlifescience.com">info@helderlifescience.com</a> or call +91 70154 26686.</p>
 </div>
-<div class="form-row">
-<div class="form-group"><label>Email Address</label><input type="email" name="email"></div>
-<div class="form-group"><label>Current City *</label><input required name="city"></div>
-</div>
-<div class="form-row">
-<div class="form-group"><label>Position Applying For</label><select name="position"><option>Medical Representative</option><option>Other</option></select></div>
-<div class="form-group"><label>Experience</label><select name="experience"><option>Fresher</option><option>1–2 Years</option><option>2–5 Years</option><option>5+ Years</option></select></div>
-</div>
-<p style="font-size:.85rem;color:#60717c;margin:-4px 0 14px">You can also email your resume to <a href="mailto:info@helderlifescience.com">info@helderlifescience.com</a>.</p>
-<button class="btn" type="submit">Submit Application</button>
-<div class="notice" id="careerNotice">Thank you! Your application has been submitted successfully.</div>
-</form>
 </div>
 </section>
 
@@ -598,10 +589,6 @@ async function submitForm(form, noticeId, successMsg){
   notice.style.display = 'block';
  }
 }
-document.getElementById('careerForm').addEventListener('submit',function(e){
- e.preventDefault();
- submitForm(this, 'careerNotice', 'Thank you! Your application has been submitted successfully.');
-});
 document.getElementById('enquiryForm').addEventListener('submit',function(e){
  e.preventDefault();
  submitForm(this, 'enquiryNotice', 'Thank you! Your enquiry has been submitted successfully.');
